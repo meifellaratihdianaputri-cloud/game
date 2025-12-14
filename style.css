@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ffd6e8, #ffc0d9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    background: #fff0f7;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+}
+
+h1 {
+    color: #ff4f9a;
+}
+
+.barbie {
+    background: #ffe4f1;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    padding-top: 50px;
+}
+
+.eyes {
+    font-size: 24px;
+}
+
+.cheeks {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.lips {
+    font-size: 28px;
+}
+
+.tools button {
+    background: #ffb6d5;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tools button:hover {
+    background: #ff8fc4;
+    transform: scale(1.1);
+}
